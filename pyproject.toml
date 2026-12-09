@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "initial-feedback-alignment"
+version = "0.1.0"
+description = "Python environment for project <initial-feedback-alignment>"
+authors = ["Anonymized"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+numpy = "^2.2.3"
+matplotlib = "^3.10.0"
+pep8 = "^1.7.1"
+torch = {version = "^2.6.0+cu118", source = "pytorch"}
+torchvision = {version = "^0.21.0+cu118", source = "pytorch"}
+torchaudio = {version = "^2.6.0+cu118", source = "pytorch"}
+toml = "^0.10.2"
+
+[[tool.poetry.source]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu118"
+priority = "explicit"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

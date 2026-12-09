@@ -1,0 +1,17 @@
+[model]
+model_type = "EfficientNetB0"    # Linear, LeNet, AlexNet, ResNet18, EfficientNetB0
+
+[training]
+dataset = "CIFAR10"
+batch_size = 256
+learning_rate = 1e-4
+epochs = 20
+
+[experiment]
+num_net = 5
+init_angles = [0, 90]
+
+[path]
+dataset = "./dataset"
+results = "./results"
+figures = "./figures"
